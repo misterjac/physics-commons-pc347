@@ -1,0 +1,21 @@
+Python 3.9.6, standard library
+Bilateral-shift clock on l^2(Z), two complementary momentum-arc marks
+|[Q(0), M+]_(0,-1)| = 0.318309886, undisturbed Pr(+) = 0.355810785
+Clock/mark covariance residual after three periods: 1.388e-17
+  w      joint TV      mark drift   RMS(t/L) for L=w^2
+  1     0.2689027     0.0101572      2.36985408
+  2     0.1399267     0.0008207      0.73383446
+  4     0.0554238     0.0012564      0.28378172
+  8     0.0164396     0.0005123      0.12942953
+ 16     0.0043213     0.0001436      0.06306098
+ 32     0.0011029     0.0000369      0.03132036
+ 64     0.0002857     0.0000093      0.01563380
+TV quadrature change at w=64 after grid doubling: 3.856e-10
+Kinematic check of the logarithmic-flux identity for a classical path
+z(T) = T (1.2 + 0.4 sin(log T)), one outward crossing per plane
+ periods + remainder    avg physical flux   avg velocity mark     residual
+      1 + 0.0         0.221344813         0.221344813       3.224e-11
+      1 + 1.1         0.238767552         0.233594694       5.173e-03
+      4 + 1.1         0.226248430         0.224792533       1.456e-03
+     16 + 1.1         0.222610523         0.222234730       3.758e-04
+PASS

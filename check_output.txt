@@ -1,0 +1,13 @@
+Python 3.9.6, standard library
+Free plane, scaled time window [0.54 L, 0.75 L], m = hbar = 1
+ L       ABK mass       flux mass    momentum limit    |ABK-flux|
+ 20     0.413566707     0.415641414     0.395069560   2.075e-03
+ 80     0.395390406     0.395415606     0.395069560   2.520e-05
+320     0.395143805     0.395145392     0.395069560   1.587e-06
+Maximum change after doubling both quadrature grids at L=320: 1.838e-10
+Time-dependent two-site model, 23 intervals, sitewise time-dependent gauge
+Gauge covariance residual (maximum absolute entry): 3.333e-16
+Preparation-time covariance residual (maximum absolute entry): 8.885e-16
+Minimum bin eigenvalue: -9.714e-17
+Finite-window normalization residual (including lower-end mass): 1.214e-17
+PASS
