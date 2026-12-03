@@ -1,0 +1,8 @@
+branch 1: k=0.2036829758, E=0.0188339525, v=0.2000000000, local phase slope=0.24516374
+branch 2: k=0.4805004147, E=0.1025437845, v=0.2000000000, local phase slope=2.06394597
+Point-current determinant at cell phase 0: -0.001655950.
+plane L/(2pi)= 256: signed mass=0.15893448, negative mass=0.01574281
+plane L/(2pi)=1024: signed mass=0.13616743, negative mass=0.01648850
+plane L/(2pi)=4096: signed mass=0.13806193, negative mass=0.01634309
+Analytic phase average for this packet/window: negative mass=0.01630314.
+PASS

@@ -1,0 +1,8 @@
+108 transfers, max observed error / Gronwall bound = 0.375573
+max relative change on doubling RK4 resolution = 1.490e-08
+k =   1: direct angular fraction 0.125000, exact 1/8
+k = 5/4: direct angular fraction 0.100000, exact 1/10
+k = 7/4: direct angular fraction 0.071425, exact 1/14
+k =   2: direct angular fraction 0.062500, exact 1/16
+uniform positive lower bound for all spectral weights = 1/16
+PASS
